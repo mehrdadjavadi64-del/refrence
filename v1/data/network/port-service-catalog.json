@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "dataset_id": "port_service_catalog",
+  "dataset_version": 1,
+  "updated_at": "2026-12-13T00:00:00Z",
+  "locale": "und",
+  "description": "Service labels and explanations for local device port inspection. Never use a port number alone as a malware verdict.",
+  "services": [
+    {
+      "service": "ssh",
+      "transport": "tcp",
+      "default_ports": [
+        22
+      ],
+      "label_fa": "SSH",
+      "description_fa": "ارتباط پوسته امن و مدیریت از راه دور."
+    },
+    {
+      "service": "dns",
+      "transport": "udp",
+      "default_ports": [
+        53
+      ],
+      "label_fa": "DNS",
+      "description_fa": "پرس‌وجوی نام دامنه."
+    },
+    {
+      "service": "http",
+      "transport": "tcp",
+      "default_ports": [
+        80,
+        8080
+      ],
+      "label_fa": "HTTP",
+      "description_fa": "سرویس وب؛ شماره پورت به‌تنهایی نوع دقیق برنامه را ثابت نمی‌کند."
+    },
+    {
+      "service": "https",
+      "transport": "tcp",
+      "default_ports": [
+        443,
+        8443
+      ],
+      "label_fa": "HTTPS",
+      "description_fa": "سرویس وب مبتنی بر TLS."
+    },
+    {
+      "service": "adb-tcp-debugging",
+      "transport": "tcp",
+      "default_ports": [
+        5555
+      ],
+      "label_fa": "احتمال ADB روی TCP",
+      "description_fa": "فقط یک تطبیق احتمالی بر اساس پورت است و نیازمند تأیید مستقل است."
+    }
+  ]
+}

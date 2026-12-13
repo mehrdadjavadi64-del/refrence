@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "reference_version": 1,
+  "issued_at": "2026-12-13T00:00:00Z",
+  "expires_at": "2027-12-13T00:00:00Z",
+  "application_compatibility": {
+    "min_version_code": 1,
+    "max_version_code": null
+  },
+  "source_catalog_version": 1,
+  "datasets": [
+    {
+      "dataset_id": "phishing_domains",
+      "path": "data/urls/phishing-domains.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "url_intelligence",
+      "description": "Phishing domain indicators",
+      "locale": "und",
+      "sha256": "5bbe6bbdbf22983fcba1940ed51135433ba8e51c6cdc73028c72934689023a0c",
+      "size_bytes": 264,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "shortener_domains",
+      "path": "data/urls/shortener-domains.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "url_intelligence",
+      "description": "URL shortener domain catalog",
+      "locale": "und",
+      "sha256": "cdafc8fcdd5b1117cd30f9a241911571e98a1261b2e6e386444d63f0c4569b88",
+      "size_bytes": 257,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "lookalike_domains",
+      "path": "data/urls/lookalike-domains.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "url_intelligence",
+      "description": "Lookalike domain indicators",
+      "locale": "und",
+      "sha256": "656c208a09edfceb743cd26a25cb3007c6c27670e089be7a1bbfc7735ff73e01",
+      "size_bytes": 271,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "message_rules_fa",
+      "path": "data/messages/message-rules-fa.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "message_intelligence",
+      "description": "Persian contextual message and social-engineering rules. Existing built-in rules remain active.",
+      "locale": "fa",
+      "sha256": "73e247e2e5789e6ef8e7d37edc51e1e55b822332211663f5721517384ec015fe",
+      "size_bytes": 275,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "message_rules_en",
+      "path": "data/messages/message-rules-en.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "message_intelligence",
+      "description": "English contextual message and social-engineering rules. Existing built-in rules remain active.",
+      "locale": "en",
+      "sha256": "3d3eaf67e63b9248c7f7ed462885fd50652953c384e1571aa1b7b95fef8cb281",
+      "size_bytes": 275,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "message_rules_finglish",
+      "path": "data/messages/message-rules-finglish.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "message_intelligence",
+      "description": "Finglish contextual message and social-engineering rules. Existing built-in rules remain active.",
+      "locale": "finglish",
+      "sha256": "28b3d9f00a145045c2cc225b39f0f09eef1d1c92580fb93cf876d3a095e76310",
+      "size_bytes": 288,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "permission_risk_rules",
+      "path": "data/apps/permission-risk-rules.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "app_intelligence",
+      "description": "Permission risk rules",
+      "locale": "und",
+      "sha256": "317bfe20b47475ba097cfa8c9f96df8a7cdd790db6f2c2c417591a8cca09b6b6",
+      "size_bytes": 269,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "tracker_sdk_signatures",
+      "path": "data/apps/tracker-sdk-signatures.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "app_intelligence",
+      "description": "Tracker and SDK signatures",
+      "locale": "und",
+      "sha256": "b4135af93ea1c3351cf5eaf8c2e51d6c712e2a39e8bc8e06d28cd0cca8dc7074",
+      "size_bytes": 268,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "known_file_indicators",
+      "path": "data/files/known-file-indicators.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "file_intelligence",
+      "description": "Supplementary file indicators",
+      "locale": "und",
+      "sha256": "4fa34b3515b445e7e0219488e66849ff126894b14dabeaa300a2990a5b3bdcfc",
+      "size_bytes": 294,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "dns_blocklist",
+      "path": "data/network/dns-blocklist.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "network_intelligence",
+      "description": "DNS blocklist",
+      "locale": "und",
+      "sha256": "1788bd6766316dd9d50a60004d53804fba2e02fb64e900e448ad897958923657",
+      "size_bytes": 272,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "common_ports",
+      "path": "data/network/common-ports.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "network_intelligence",
+      "description": "Descriptive common port list",
+      "locale": "und",
+      "sha256": "880563075f17a43e3b78315bdd1642bc690365ca9d952528a24f3ed02796529d",
+      "size_bytes": 2747,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "port_service_catalog",
+      "path": "data/network/port-service-catalog.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "network_intelligence",
+      "description": "Descriptive port service catalog",
+      "locale": "und",
+      "sha256": "4c1bcc8080d913eda81a7565f66b63f0ed794dea90a45df19f1b220949af86f7",
+      "size_bytes": 1552,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    },
+    {
+      "dataset_id": "source_catalog",
+      "path": "data/sources/source-catalog.json",
+      "dataset_version": 1,
+      "format": "application/json",
+      "category": "provenance",
+      "description": "Source provenance registry",
+      "locale": "und",
+      "sha256": "18cba55fde5cc468b21a7d3e51fb737309f586a0d5cc1ad6a7a70346d9f7be8e",
+      "size_bytes": 267,
+      "enabled": true,
+      "last_reviewed_at": "2026-12-13T00:00:00Z",
+      "provenance": {
+        "type": "ATRA_OWNER_CURATED_STARTER_TEMPLATE",
+        "sources": [],
+        "license": "CC0-1.0",
+        "note": "Initial empty or descriptive template; contains no verified threat IOC unless explicitly documented."
+      }
+    }
+  ],
+  "publication_notes_fa": "این نسخه آغازین شامل فهرست‌های IOC خالی و کاتالوگ توصیفی پورت است. هیچ دامنه یا فایل مخربی صرفاً با این بسته تأیید نشده است.",
+  "publication_notes_en": "Initial starter release. IOC lists are empty; the port catalog is descriptive only. No malicious domain or file is asserted by this package."
+}

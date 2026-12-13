@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atra.invalid/schemas/reference-index.schema.json",
+  "title": "ATRA Reference Index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "reference_version",
+    "issued_at",
+    "expires_at",
+    "application_compatibility",
+    "datasets",
+    "source_catalog_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "reference_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "application_compatibility": {
+      "type": "object",
+      "required": [
+        "min_version_code"
+      ],
+      "properties": {
+        "min_version_code": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_version_code": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "dataset_id",
+          "path",
+          "dataset_version",
+          "format",
+          "category",
+          "sha256",
+          "size_bytes",
+          "enabled",
+          "last_reviewed_at",
+          "provenance"
+        ],
+        "properties": {
+          "dataset_id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "dataset_version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "format": {
+            "const": "application/json"
+          },
+          "category": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "locale": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "last_reviewed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "provenance": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "source_catalog_version": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

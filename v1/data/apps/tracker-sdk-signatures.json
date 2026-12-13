@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "dataset_id": "tracker_sdk_signatures",
+  "dataset_version": 1,
+  "updated_at": "2026-12-13T00:00:00Z",
+  "locale": "und",
+  "description": "Tracker and SDK signatures with provenance. Initial signature list is empty.",
+  "signatures": []
+}

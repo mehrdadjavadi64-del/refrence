@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "dataset_id": "common_ports",
+  "dataset_version": 1,
+  "updated_at": "2026-12-13T00:00:00Z",
+  "locale": "und",
+  "description": "Descriptive common-port reference. Port numbers are service hints, not threat verdicts.",
+  "ports": [
+    {
+      "port": 22,
+      "transport": "tcp",
+      "service": "ssh",
+      "description_fa": "دسترسی پوسته امن؛ بازبودن آن به‌تنهایی نشانه نفوذ نیست.",
+      "security_note_fa": "در صورت ناشناس بودن سرویس مالک، بررسی بیشتر توصیه می‌شود."
+    },
+    {
+      "port": 53,
+      "transport": "udp",
+      "service": "dns",
+      "description_fa": "پرس‌وجوی سامانه نام دامنه.",
+      "security_note_fa": "این ورودی فقط توضیح سرویس است و حکم امنیتی نیست."
+    },
+    {
+      "port": 53,
+      "transport": "tcp",
+      "service": "dns",
+      "description_fa": "ترافیک DNS روی TCP.",
+      "security_note_fa": "این ورودی فقط توضیح سرویس است و حکم امنیتی نیست."
+    },
+    {
+      "port": 80,
+      "transport": "tcp",
+      "service": "http",
+      "description_fa": "وب بدون رمزنگاری لایه TLS.",
+      "security_note_fa": "بازبودن پورت، مالک یا محتوای سرویس را مشخص نمی‌کند."
+    },
+    {
+      "port": 443,
+      "transport": "tcp",
+      "service": "https",
+      "description_fa": "وب رمزنگاری‌شده با TLS.",
+      "security_note_fa": "رایج‌بودن این پورت به معنی قابل اعتماد بودن هر سرویس نیست."
+    },
+    {
+      "port": 8080,
+      "transport": "tcp",
+      "service": "http-alt",
+      "description_fa": "پورت جایگزین رایج برای سرویس‌های HTTP یا پراکسی.",
+      "security_note_fa": "نام سرویس از روی شماره پورت قطعی نیست."
+    },
+    {
+      "port": 8443,
+      "transport": "tcp",
+      "service": "https-alt",
+      "description_fa": "پورت جایگزین رایج برای سرویس‌های HTTPS.",
+      "security_note_fa": "نام سرویس از روی شماره پورت قطعی نیست."
+    },
+    {
+      "port": 5555,
+      "transport": "tcp",
+      "service": "adb-tcp-debugging",
+      "description_fa": "ممکن است در برخی سناریوهای اشکال‌زدایی اندروید برای ADB روی TCP استفاده شود.",
+      "security_note_fa": "وجود اتصال روی این پورت به‌تنهایی اثبات نمی‌کند ADB فعال است؛ مالک و سرویس باید جداگانه تأیید شوند."
+    }
+  ]
+}

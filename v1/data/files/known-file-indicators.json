@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "dataset_id": "known_file_indicators",
+  "dataset_version": 1,
+  "updated_at": "2026-12-13T00:00:00Z",
+  "locale": "und",
+  "description": "Supplementary file indicators. This file is not a replacement for signed Hypatia BloomFilter databases.",
+  "indicators": []
+}
