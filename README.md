@@ -1,6 +1,6 @@
-# ATRA Refrence — Public Reference Intelligence Repository
+# Refrence — Public Reference Intelligence Repository AA
 
-This repository distributes versioned, owner-curated, static JSON reference datasets for ATRA.
+This repository distributes versioned, owner-curated, static JSON reference datasets for AA .
 The repository name is intentionally `refrence` to match the existing repository URL.
 
 ## First publication layout
@@ -22,12 +22,12 @@ v1/
 ```
 
 The initial IOC lists are intentionally empty. Do not interpret an empty list as proof
-that a URL, file, application or message is safe. Existing built-in ATRA rules remain
+that a URL, file, application or message is safe. Existing built-in AA rules remain
 active. The common-port and port-service files are descriptive catalogs, not threat lists.
 
 ## Trust model
 
-ATRA verifies `reference-index.json` with its dedicated pinned Reference OpenPGP key.
+AA verifies `reference-index.json` with its dedicated pinned Reference OpenPGP key.
 It then verifies every listed file using the SHA-256 value in the signed index.
 Do not upload unsigned `.asc` placeholders. Create the detached signature only after
 the real Reference signing key has been securely provisioned.
